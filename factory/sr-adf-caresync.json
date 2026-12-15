@@ -1,0 +1,12 @@
+{
+	"name": "sr-adf-caresync",
+	"properties": {
+		"globalParameters": {
+			"email_recipient": {
+				"type": "string",
+				"value": "moondsunita138@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
